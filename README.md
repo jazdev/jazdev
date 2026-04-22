@@ -4,9 +4,9 @@ Coded before I designed. Still do.
 
 CS degree. 10+ years shipping products. Built a design studio to 8-figure INR revenue.
 
-Today: Leading design at PhysicsWallah (LTV, Revenue & E-commerce). Also running Project #KUWA (Keeping Up With AI) — encouraging the design team actually using AI - not in demos, but in their daily workflows.
+Today: Leading design at PhysicsWallah (LTV, Revenue & E-commerce). Also running Project #KUWA (Keeping Up With AI) — encouraging the design team to actually use AI - not in demos, but in their daily workflows.
 
-By night: [singh.am](https://singh.am). Writing, tools, and content for product folks who think like builders.
+At [singh.am](https://singh.am), I'm writing, making tools, and content for product folks who think like builders.
 
 ---
 
