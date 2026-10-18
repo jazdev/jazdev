@@ -1,10 +1,10 @@
-# Jaz — Lead/Staff Product Designer who builds
+# Jaz — Forward Deployed Product Designer • Super IC
 
 Coded before I designed. Still do.
 
-CS degree. 10+ years shipping products. Built a design studio to 8-figure INR revenue. Ex-BookMyShow.
-
 Today: Leading design at PhysicsWallah (LTV, Revenue & E-commerce). Also running Project #KUWA (Keeping Up With AI) — encouraging the design team to actually use AI - not in demos, but in their daily workflows.
+
+Earlier: CS degree. 10+ years shipping products. Built a design studio to 8-figure INR revenue. Ex-BookMyShow.
 
 At [singh.am](https://singh.am), I'm writing about design x AI, making tools and content for product folks who think like builders.
 
@@ -24,4 +24,4 @@ Not actively maintained. But they run. And they explain why I design differently
 
 ---
 
-[singh.am](https://singh.am) · [@jzdevs](https://twitter.com/jzdevs) · [LinkedIn](https://linkedin.com/in/jazdev) · [Newsletter](https://ampmdesign.substack.com)
+[singh.am](https://singh.am) · [@jzdevs](https://twitter.com/jzdevs) · [LinkedIn](https://linkedin.com/in/jazdev) · [Newsletter](https://www.linkedin.com/newsletters/am-pm-design-6953213973299159040/)
