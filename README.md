@@ -1,4 +1,4 @@
-# Jaz — Forward Deployed Product Designer • Super IC
+# Jaz — Product Design Engineer • Super IC
 
 Coded before I designed. Still do.
 
